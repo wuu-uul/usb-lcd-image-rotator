@@ -1,0 +1,5 @@
+Pillow==13.0.0
+numpy==2.4.6
+pyserial==3.5
+pystray==0.19.5
+six==1.17.0
