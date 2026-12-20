@@ -53,8 +53,6 @@ On first launch, import images, set the display orientation, and adjust the crop
 - Drag to adjust the playback order. Start a marquee selection from blank space, or multi-select presets with Ctrl+click or Ctrl+A.
 - Adjust the screen brightness and rotation interval, and select `AUTO` or a serial port.
 - Areas within the window can be resized by dragging.
-- When a preset image is missing, unreadable, or has the wrong dimensions, its row is shown in gray; rotation skips it automatically, and it becomes usable again after the file is repaired and rotation is restarted.
-- The rotation interval, serial port, last selected preset group, window position/size, and pane position are remembered automatically.
 
 ## Defaults on first run
 
@@ -64,16 +62,7 @@ The table below applies when there are no saved preferences. Brightness, close-w
 | --- | --- |
 | Portrait screen size | 320 × 480 pixels |
 | Landscape screen size | 480 × 320 pixels |
-| Serial port | `AUTO` |
-| Rotation interval | 60 seconds (range 5–86400 seconds) |
-| Brightness | 50% (range 0–100%) |
-| Editor orientation | Portrait |
-| Editor rotation | 0° |
-| Close-window behavior | Minimize to the system tray |
-| Selected preset group | All presets |
 | Initial main window size | 980 × 650; minimum 760 × 560 |
-| Main window position | Centered on screen |
-| Initial preview canvas | 200 × 300 pixels; the main preview scales with its panel |
 
 Image presets, preferences, and logs are stored under the user's home directory: `~/.turing-smart-screen-image-rotator`; the log file is `logs/app.log` inside that directory. You can also click "Open log folder" in Settings.
 
