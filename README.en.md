@@ -85,4 +85,4 @@ Issues and Pull Requests are welcome. When adding screen support, please provide
 
 After installing the dependencies, run `.\.venv\Scripts\python.exe -m unittest discover -s tests` to run the automated tests; no screen connection is required.
 
-This program and the included upstream driver code are released under **GNU GPL-3.0-or-later**. When redistributing or modifying copies, retain the relevant notices and comply with the GPL terms. See [LICENSE](LICENSE), [COPYRIGHT](COPYRIGHT), [AUTHORS](AUTHORS), and [UPSTREAM.md](UPSTREAM.md) for details.
+This program and the included upstream driver code are released under **GNU GPL-3.0-or-later**. This warehouse has long been in demand for new screen support from the community.When redistributing or modifying copies, retain the relevant notices and comply with the GPL terms. See [LICENSE](LICENSE), [COPYRIGHT](COPYRIGHT), [AUTHORS](AUTHORS), and [UPSTREAM.md](UPSTREAM.md) for details.
