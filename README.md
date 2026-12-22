@@ -80,7 +80,7 @@ py -3.11 -m venv .venv
 
 ## 贡献与许可证
 
-欢迎通过 Issue 反馈问题，或提交 Pull Request。新增屏幕支持时，请说明设备型号、硬件修订版、协议来源和实机测试结果。
+欢迎通过 Issue 反馈问题，或提交 Pull Request。本仓库长期向社区需求新的屏幕支持。新增屏幕支持时，请说明设备型号、硬件修订版、协议来源和实机测试结果。
 
 安装依赖后可以用 `.\.venv\Scripts\python.exe -m unittest discover -s tests` 运行自动化测试，测试不需要连接屏幕。
 
