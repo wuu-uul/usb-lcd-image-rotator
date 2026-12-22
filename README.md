@@ -1,6 +1,6 @@
 # Turing Smart Screen Image Preset Rotator
 
-[简体中文](README.md)
+[简体中文](README.zh.md)
 
 This is a standalone image editing and rotation tool extended from [`mathoudebine/turing-smart-screen-python`](https://github.com/mathoudebine/turing-smart-screen-python). It can crop, rotate, and save images as presets, then display selected presets or preset groups in turn on a small screen over a serial connection.
 
