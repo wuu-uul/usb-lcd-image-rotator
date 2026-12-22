@@ -1,6 +1,6 @@
 # 图灵智显图片预设轮换
 
-[English](README.en.md)
+[English](README.md)
 
 这是从 [`mathoudebine/turing-smart-screen-python`](https://github.com/mathoudebine/turing-smart-screen-python) 拓展而来的独立图片编辑与轮播工具。它可以将图片裁切、旋转并保存为预设，再通过串口将选定预设或预设组轮流显示到小屏上。
 
